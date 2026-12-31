@@ -1,0 +1,3 @@
+# Protected files: exact name, relative path, ya allowlist path likh sakte hain.
+important_trip_video.mp4
+sample_exports/college_notes_backup.zip
